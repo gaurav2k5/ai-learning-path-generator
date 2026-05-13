@@ -4,7 +4,9 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 # Paste your real OpenRouter API key here
-OPENROUTER_API_KEY = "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"
+import os
+
+OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
 
 # FastAPI app
 app = FastAPI()
